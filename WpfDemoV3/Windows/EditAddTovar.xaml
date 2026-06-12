@@ -1,0 +1,61 @@
+﻿<Window x:Class="WpfDemoV3.Windows.EditAddTovar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfDemoV3.Windows"
+        mc:Ignorable="d"
+        Title="Форма товара" Height="600" Width="800"
+        Icon="/Resources/icon.ico">
+    <Grid>
+        <TextBlock Text="Форма товара" HorizontalAlignment="Center" FontSize="20" Height="50" VerticalAlignment="Top"/>
+        <StackPanel HorizontalAlignment="Center" Orientation="Vertical" VerticalAlignment="Center" MinWidth="200">
+            <Image Source="{Binding ProductImage}" Width="100" Height="100"/>
+            <StackPanel Orientation="Horizontal" x:Name="TovarId">
+                <TextBlock Text="ID товара:"/>
+                <TextBlock Text="{Binding Id}"/>
+            </StackPanel>
+            <StackPanel  Orientation="Horizontal">
+                <TextBlock Text="Наименование:"/>
+                <TextBox Text="{Binding Name}" x:Name="TxtName"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Категория:"/>
+                <ComboBox x:Name="CmbxCategory" DisplayMemberPath="Name" SelectedValue="{Binding CategoryId}"  SelectedValuePath="Id"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Описание:"/>
+                <TextBox x:Name="TxtDescription" Text="{Binding Description}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Производитель:"/>
+                <ComboBox x:Name="CmbxManufacturer" SelectedValue="{Binding ManufacturerId}" DisplayMemberPath="Name" SelectedValuePath="Id"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Поставщик:"/>
+                <ComboBox x:Name="CmbxDeliver" SelectedValue="{Binding DeliverId}" DisplayMemberPath="Name" SelectedValuePath="Id"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Цена:"/>
+                <TextBox x:Name="TxtCost" Text="{Binding Cost}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Единица измерения:"/>
+                <ComboBox x:Name="CmbxEdIzm" SelectedValue="{Binding EdIzmId}" DisplayMemberPath="Name" SelectedValuePath="Id"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Количество на складе:"/>
+                <TextBox x:Name="TxtKolvo" Text="{Binding Count}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Действующая скидка %:"/>
+                <TextBox x:Name="TxtSale" Text="{Binding Sale}" />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 0" HorizontalAlignment="Center">
+                <Button x:Name="BtnSave" Content="Сохранить" Click="BtnSave_Click"/>
+                <Button x:Name="BtnBack" Margin="20 0 0 0" Content="Назад" Click="BtnBack_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

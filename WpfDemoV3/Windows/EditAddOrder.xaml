@@ -1,0 +1,49 @@
+﻿<Window x:Class="WpfDemoV3.Windows.EditAddOrder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfDemoV3.Windows"
+        mc:Ignorable="d"
+        Title="EditAddOrder" Height="500" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Height="auto">
+            <TextBlock Text="Артикул" TextAlignment="Center"/>
+            <TextBox Text="{Binding Articul}" IsReadOnly="True"/>
+            <TextBlock Text="Статус" TextAlignment="Center"/>
+            <ComboBox x:Name="CmbxOrderStatus" Width="200" SelectedValuePath="Id" SelectedValue="{Binding StatusId}"  DisplayMemberPath="Name"/>
+            <TextBlock Text="Адрес Пункта выдачи"/>
+            <ComboBox x:Name="CmbxPVZ" Width="200" SelectedValuePath="Id" SelectedValue="{Binding PunktVidachiId}" DisplayMemberPath="GetAddress"/>
+            <TextBlock Text="дата заказа"/>
+            <DatePicker x:Name="DpOrderDate" SelectedDate="{Binding DateOrder}" Width="200" Height="40"/>
+            <TextBlock Text="дата выдачи"/>
+            <DatePicker x:Name="DpGiveDate" SelectedDate="{Binding DateDeliver}" Width="200" Height="40"/>
+            <TextBlock Text="Клиент"/>
+            <ComboBox x:Name="CmbxClient" Width="200" SelectedValuePath="Id" DisplayMemberPath="UserFIO" SelectedValue="{Binding UserId}" Cursor=""/>
+            <Button x:Name="BtnSend" Content="Сохранить" Width="200" Click="BtnSend_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+            <TextBlock Text="Товары" HorizontalAlignment="Center"/>
+            <DataGrid x:Name="DgTovar" IsReadOnly="True" AutoGenerateColumns="False" ColumnWidth="*" MouseDoubleClick="DgTovar_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Артикул" Binding="{Binding Articul}"/>
+                    <DataGridTextColumn Header="Название" Binding="{Binding Name}"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+            <TextBlock Text="Список заказов" HorizontalAlignment="Center"/>
+            <DataGrid x:Name="DgOrders" IsReadOnly="True" ColumnWidth="*" AutoGenerateColumns="False" MouseDoubleClick="DgOrders_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Артикул товара" Binding="{Binding Tovar.Articul}"/>
+                    <DataGridTextColumn Header="Артикул" Binding="{Binding Order.Articul}"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </StackPanel>
+    </Grid>
+</Window>

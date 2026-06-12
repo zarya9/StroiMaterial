@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\pages\\tovarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\tovarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\pages\\tovarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\tovarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\managerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\managerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\windows\\editaddorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\windows\\editaddorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\windows\\editaddtovar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\windows\\editaddtovar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\windows\\editaddorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\windows\\editaddorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\dbmodel\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\dbmodel\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\dbmodel\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\dbmodel\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\classes\\connectionclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\classes\\connectionclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\windows\\editaddtovar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\windows\\editaddtovar.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\dbmodel\\particals\\punktvidachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\dbmodel\\particals\\punktvidachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\dbmodel\\particals\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\dbmodel\\particals\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\dbmodel\\particals\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\dbmodel\\particals\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\managerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\managerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|c:\\users\\zarip\\source\\repos\\wpfdemov3\\wpfdemov3\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\wpfdemov3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F633FC4F-45AA-40A5-AE4B-AF2057B5FF49}|WpfDemoV3\\WpfDemoV3.csproj|solutionrelative:wpfdemov3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\App.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\App.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\App.xaml",
+              "RelativeToolTip": "WpfDemoV3\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T15:41:23.552Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TovarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\TovarPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\TovarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\TovarPage.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\TovarPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T18:41:12.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TovarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\TovarPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\TovarPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\TovarPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\TovarPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-09T18:00:40.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Model1.edmx",
+              "RelativeDocumentMoniker": "WpfDemoV3\\DBModel\\Model1.edmx",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "WpfDemoV3\\DBModel\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-11T21:51:30.467Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Order.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\DBModel\\Order.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Order.cs",
+              "RelativeToolTip": "WpfDemoV3\\DBModel\\Order.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwBwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T09:25:05.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Windows\\EditAddOrder.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddOrder.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Windows\\EditAddOrder.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddOrder.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Windows\\EditAddOrder.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T20:15:14.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditAddOrder.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddOrder.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Windows\\EditAddOrder.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddOrder.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Windows\\EditAddOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T15:33:40.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditAddTovar.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddTovar.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Windows\\EditAddTovar.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddTovar.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Windows\\EditAddTovar.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-10T18:06:22.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T15:14:42.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditAddTovar.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddTovar.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Windows\\EditAddTovar.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Windows\\EditAddTovar.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Windows\\EditAddTovar.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwDMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T20:39:13.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PunktVidachi.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\PunktVidachi.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\DBModel\\Particals\\PunktVidachi.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\PunktVidachi.cs",
+              "RelativeToolTip": "WpfDemoV3\\DBModel\\Particals\\PunktVidachi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:24:25.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:48:02.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Pages\\AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:00:26.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tovar.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\Tovar.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\DBModel\\Particals\\Tovar.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\Tovar.cs",
+              "RelativeToolTip": "WpfDemoV3\\DBModel\\Particals\\Tovar.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T19:09:16.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\Users.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\DBModel\\Particals\\Users.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\DBModel\\Particals\\Users.cs",
+              "RelativeToolTip": "WpfDemoV3\\DBModel\\Particals\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:56:18.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConnectionClass.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Classes\\ConnectionClass.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Classes\\ConnectionClass.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Classes\\ConnectionClass.cs",
+              "RelativeToolTip": "WpfDemoV3\\Classes\\ConnectionClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:31:44.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\ClientPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T16:47:11.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T14:51:08.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\MainWindow.xaml",
+              "RelativeToolTip": "WpfDemoV3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-09T16:43:18.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\AuthPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AuthPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-09T17:43:30.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManagerPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ManagerPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\ManagerPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ManagerPage.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\ManagerPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:55:57.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ManagerPage.xaml",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\ManagerPage.xaml",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\ManagerPage.xaml",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\ManagerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T16:55:09.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\App.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:55:55.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AuthPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\Pages\\AuthPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\Pages\\AuthPage.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\Pages\\AuthPage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:48:20.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfDemoV3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zarip\\source\\repos\\WpfDemoV3\\WpfDemoV3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfDemoV3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:43:16.458Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

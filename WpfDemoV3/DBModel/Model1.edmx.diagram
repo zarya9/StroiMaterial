@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="63f32ca61d1c4d469de5525af86f8710" Name="Diagram1">
+        <EntityTypeShape EntityType="DBV3Model.Category" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Deliver" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.EdIzm" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Manufacturer" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Order" Width="1.5" PointX="3" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.OrderStatus" Width="1.5" PointX="0.75" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.OrderTovar" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.PunktVidachi" Width="1.5" PointX="0.75" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Roles" Width="1.5" PointX="1.5" PointY="21.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Tovar" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBV3Model.Users" Width="1.5" PointX="0.75" PointY="18.5" IsExpanded="true" />
+        <AssociationConnector Association="DBV3Model.FK_Tovar_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Tovar_Deliver" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Tovar_EdIzm" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Tovar_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Order_OrderStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Order_PunktVidachi1" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Order_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_OrderTovar_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_OrderTovar_Tovar" ManuallyRouted="false" />
+        <AssociationConnector Association="DBV3Model.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
